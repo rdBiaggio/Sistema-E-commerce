@@ -4,7 +4,6 @@
     {
         Pending,
         Authorized,
-        Rejected,
-        Refunded
+        Rejected
     }
 }

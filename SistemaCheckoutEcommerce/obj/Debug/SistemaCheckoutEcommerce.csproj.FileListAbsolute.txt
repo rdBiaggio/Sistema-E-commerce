@@ -6,3 +6,11 @@ C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\C#\SistemaCheckoutEcommerc
 C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\C#\SistemaCheckoutEcommerce\obj\Debug\SistemaCheckoutEcommerce.exe
 C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\C#\SistemaCheckoutEcommerce\obj\Debug\SistemaCheckoutEcommerce.pdb
 C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\C#\SistemaCheckoutEcommerce\obj\Debug\SistemaCheckoutEcommerce.exe.config
+C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\Projetos\SistemaCheckoutEcommerce\bin\Debug\SistemaCheckoutEcommerce.exe.config
+C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\Projetos\SistemaCheckoutEcommerce\bin\Debug\SistemaCheckoutEcommerce.exe
+C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\Projetos\SistemaCheckoutEcommerce\bin\Debug\SistemaCheckoutEcommerce.pdb
+C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\Projetos\SistemaCheckoutEcommerce\obj\Debug\SistemaCheckoutEcommerce.csproj.AssemblyReference.cache
+C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\Projetos\SistemaCheckoutEcommerce\obj\Debug\SistemaCheckoutEcommerce.exe.config
+C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\Projetos\SistemaCheckoutEcommerce\obj\Debug\SistemaCheckoutEcommerce.csproj.CoreCompileInputs.cache
+C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\Projetos\SistemaCheckoutEcommerce\obj\Debug\SistemaCheckoutEcommerce.exe
+C:\Users\rafae\OneDrive\Área de Trabalho\Curso Udemy\Projetos\SistemaCheckoutEcommerce\obj\Debug\SistemaCheckoutEcommerce.pdb

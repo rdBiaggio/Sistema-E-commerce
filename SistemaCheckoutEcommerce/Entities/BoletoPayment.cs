@@ -8,7 +8,7 @@ namespace SistemaCheckoutEcommerce.Entities
         public string BarCode { get; private set; }
         public DateTime Expirationdate { get; private set; }
 
-        public BoletoPayment(double amount) : base(amount) 
+        public BoletoPayment(double amount, int id) : base(amount, id) 
         {
             Expirationdate = DateTime.Now.AddDays(3);
             BarCode = GenerateFakeBarCode();
@@ -20,7 +20,7 @@ namespace SistemaCheckoutEcommerce.Entities
         {
             if(amount > 0)
             {
-                Console.WriteLine($"Boleto gerado: {BarCode}");
+                Console.WriteLine($"Boleto gerado com sucesso: {BarCode}");
                 Status = PaymentStatus.Pending;
                 return true;
             }

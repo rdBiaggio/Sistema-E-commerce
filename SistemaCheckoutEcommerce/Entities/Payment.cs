@@ -1,20 +1,24 @@
-﻿using System;
-using SistemaCheckoutEcommerce.Entities.Enums;
+﻿using SistemaCheckoutEcommerce.Entities.Enums;
 using SistemaCheckoutEcommerce.Services;
 
 namespace SistemaCheckoutEcommerce.Entities
 {
     public abstract class Payment : IPaymentProcessor
     {
-        public Guid Id { get; private set; }
-        public DateTime Moment { get; private set; }
+        private static int _idCounter = 1;
+        public int Id { get; private set; }
         public double Amount { get; protected set; }
         public PaymentStatus Status { get; protected set; }
 
-        public Payment(double amount)
+        protected Payment(double amount)
         {
-            Id = Guid.NewGuid();
-            Moment = DateTime.Now;
+            Id = ++_idCounter;
+            Amount = amount;
+            Status = PaymentStatus.Pending;
+        }
+        public Payment(double amount, int id)
+        {
+            Id = id;
             Amount = amount;
             Status = PaymentStatus.Pending;
         }

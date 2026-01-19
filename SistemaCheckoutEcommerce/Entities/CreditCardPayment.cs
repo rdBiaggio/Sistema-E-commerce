@@ -1,5 +1,5 @@
-﻿using System;
-using SistemaCheckoutEcommerce.Entities.Enums;
+﻿using SistemaCheckoutEcommerce.Entities.Enums;
+using SistemaCheckoutEcommerce.Entities.Exceptions;
 
 namespace SistemaCheckoutEcommerce.Entities
 {
@@ -8,7 +8,7 @@ namespace SistemaCheckoutEcommerce.Entities
         public string NumberCard { get; private set; }
         public double Salary { get; private set; }
         public double Limit { get; private set; }
-        public CreditCardPayment(string numberCard, double salary, double amount) : base(amount)
+        public CreditCardPayment(string numberCard, double salary, double amount, int id) : base(amount, id)
         {
             NumberCard = numberCard;
             Limit = salary * 0.4;
@@ -16,22 +16,13 @@ namespace SistemaCheckoutEcommerce.Entities
 
         public override bool Process(double amount)
         {
+
             if (amount > Limit)
-            {
-                Console.WriteLine("Pagamento rejeitado: limite insuficiente.");
-                Status = PaymentStatus.Rejected;
-                return false;
-            }
-            else
-            {
-                Console.WriteLine($"Cartão {NumberCard} autorizado! Limite disponível: {Limit-amount}");
-                Status = PaymentStatus.Authorized;
-                return true;
-            }
+                throw new InsufficientFundsException("Limite insufiente para completar a transação.");
+
+            Status = PaymentStatus.Authorized;
+            return true;
         }
-
         public override string PaymentMethodName => "Cartão de Crédito";
-
-
     }
 }

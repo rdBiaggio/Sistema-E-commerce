@@ -1,34 +1,38 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\",
+  "WorkspaceRootPath": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\c#\\sistemacheckoutecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\projetos\\sistemacheckoutecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\c#\\sistemacheckoutecommerce\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\projetos\\sistemacheckoutecommerce\\entities\\pendingregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:entities\\pendingregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\c#\\sistemacheckoutecommerce\\entities\\boletopayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\entities\\boletopayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:entities\\boletopayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\c#\\sistemacheckoutecommerce\\entities\\creditcardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\entities\\creditcardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:entities\\creditcardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\c#\\sistemacheckoutecommerce\\services\\ipaymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\projetos\\sistemacheckoutecommerce\\entities\\debitcardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:entities\\debitcardpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\services\\ipaymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:services\\ipaymentprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\c#\\sistemacheckoutecommerce\\entities\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:entities\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|c:\\users\\rafae\\onedrive\\\u00E1rea de trabalho\\curso udemy\\c#\\sistemacheckoutecommerce\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0075D567-6586-4C6D-9CC2-F3C63F92B914}|SistemaCheckoutEcommerce.csproj|solutionrelative:entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -44,91 +48,104 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Program.cs",
+              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-16T15:30:59.503Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PaymentService.cs",
-              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Services\\PaymentService.cs",
-              "RelativeDocumentMoniker": "Services\\PaymentService.cs",
-              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Services\\PaymentService.cs",
-              "RelativeToolTip": "Services\\PaymentService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "DebitCardPayment.cs",
+              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\DebitCardPayment.cs",
+              "RelativeDocumentMoniker": "Entities\\DebitCardPayment.cs",
+              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\DebitCardPayment.cs",
+              "RelativeToolTip": "Entities\\DebitCardPayment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAoAAABoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T14:24:20.915Z",
+              "WhenOpened": "2026-01-19T14:45:26.933Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "BoletoPayment.cs",
-              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Entities\\BoletoPayment.cs",
-              "RelativeDocumentMoniker": "Entities\\BoletoPayment.cs",
-              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Entities\\BoletoPayment.cs",
-              "RelativeToolTip": "Entities\\BoletoPayment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T14:03:28.054Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "CreditCardPayment.cs",
-              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Entities\\CreditCardPayment.cs",
+              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\CreditCardPayment.cs",
               "RelativeDocumentMoniker": "Entities\\CreditCardPayment.cs",
-              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Entities\\CreditCardPayment.cs",
+              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\CreditCardPayment.cs",
               "RelativeToolTip": "Entities\\CreditCardPayment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-16T13:13:32.245Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PendingRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\PendingRegistration.cs",
+              "RelativeDocumentMoniker": "Entities\\PendingRegistration.cs",
+              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\PendingRegistration.cs",
+              "RelativeToolTip": "Entities\\PendingRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T17:21:31.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "Services\\PaymentService.cs",
+              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Services\\PaymentService.cs",
+              "RelativeToolTip": "Services\\PaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:24:20.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Entities\\Payment.cs",
+              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\Payment.cs",
+              "RelativeToolTip": "Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T12:38:24.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BoletoPayment.cs",
+              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\BoletoPayment.cs",
+              "RelativeDocumentMoniker": "Entities\\BoletoPayment.cs",
+              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Entities\\BoletoPayment.cs",
+              "RelativeToolTip": "Entities\\BoletoPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T14:03:28.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "IPaymentProcessor.cs",
-              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Services\\IPaymentProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Services\\IPaymentProcessor.cs",
               "RelativeDocumentMoniker": "Services\\IPaymentProcessor.cs",
-              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Services\\IPaymentProcessor.cs",
+              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\Projetos\\SistemaCheckoutEcommerce\\Services\\IPaymentProcessor.cs",
               "RelativeToolTip": "Services\\IPaymentProcessor.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-16T12:58:44.508Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PaymentStatus.cs",
-              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Entities\\Enums\\PaymentStatus.cs",
-              "RelativeDocumentMoniker": "Entities\\Enums\\PaymentStatus.cs",
-              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Entities\\Enums\\PaymentStatus.cs",
-              "RelativeToolTip": "Entities\\Enums\\PaymentStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T12:51:16.505Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Payment.cs",
-              "DocumentMoniker": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Entities\\Payment.cs",
-              "RelativeDocumentMoniker": "Entities\\Payment.cs",
-              "ToolTip": "C:\\Users\\rafae\\OneDrive\\\u00C1rea de Trabalho\\Curso Udemy\\C#\\SistemaCheckoutEcommerce\\Entities\\Payment.cs",
-              "RelativeToolTip": "Entities\\Payment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-16T12:38:24.178Z",
               "EditorCaption": ""
             }
           ]
